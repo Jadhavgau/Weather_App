@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+}
+
+.container {
+    text-align: center;
+    background-color: rgba(255,255,255,0.85);
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    width: 350px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+    }
+
+.sunIcon{
+  display: inline-block;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: transform 0.4s ease, filter 0.3s;
+}
+
+.sunIcon:hover {
+  transform: rotate(30deg) scale(1.1);
+  filter: drop-shadow(0 0 10px gold);
+}
+
+body.active {  
+    background: linear-gradient(to bottom, #87ceeb, #fefcea);
+}
+
+.container.active2{
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
+}
+
+#cityInput {
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: none;
+    width: 80%;
+    font-size: 16px;
+    margin-bottom: 20px;
+    outline: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#btn1 {
+    background-color: #ffffffaa;
+    border: none;
+    border-radius: 50%;
+    padding: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 30px;
+}
+
+#btn1:hover {
+    transform: scale(1.1);
+    background-color: #ffffff;
+}
+
+#btn1 svg path {
+    fill: #333;
+}
+
+#result {
+    background-color: #f0f4f8;
+    padding: 20px;
+    border-radius: 15px;
+    font-size: 16px;
+    color: #333;
+    white-space: pre-line;
+    box-shadow: 0 6px 10px rgba(0,0,0,0.1);
+}
